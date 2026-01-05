@@ -1,16 +1,101 @@
-# React + Vite
+# Online Courses Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a simple **online courses management platform** developed as part of a technical assessment.
 
-Currently, two official plugins are available:
+It allows administrators to create, edit, publish/unpublish, and delete courses, as well as manage their lessons.  
+The project follows good practices in both **backend (Clean Architecture)** and **frontend (React)**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🧱 Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The project is divided into two main parts:
 
-## Expanding the ESLint configuration
+├── backend/ # ASP.NET Core Web API
+├── frontend/ # React application
+└── README.md
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Technologies Used
+
+### Backend
+- .NET 9
+- ASP.NET Core Web API
+- Entity Framework Core
+- MySQL
+- Clean Architecture
+- JWT Authentication
+- Docker & Docker Compose
+
+### Frontend
+- React
+- Axios
+- CSS (custom design system)
+- Responsive layout (Grid / Flexbox)
+
+---
+
+## ⚙️ Prerequisites
+
+Make sure you have the following installed:
+
+- **Docker** (recommended)
+- **Docker Compose**
+- **Node.js** (v18+ recommended)
+- **npm** or **yarn**
+
+---
+
+## 🐳 Running the Project with Docker (Recommended)
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/Jbuilesq/onlineCurses-Front
+```
+# Start backend services
+
+From the root or backend folder:
+```bash
+docker compose up --build
+```
+This will start:
+
+API
+
+MySQL database
+
+The backend will be available at:
+```bash
+http://localhost:6003
+
+```
+Running the Frontend
+# Go to the frontend folder
+```bash
+ cd frontend
+```
+# Install dependencies
+```bash
+ npm install
+```
+Start the development server
+```bash
+npm run dev
+```
+
+# API Configuration (Frontend)
+
+The frontend connects to the backend using Axios.
+
+Example configuration:
+
+```bash
+const API_URL = 'http://localhost:6003';
+```
+
+Author
+
+Juan David Builes Quiroz
+
+Junior Software Developer
